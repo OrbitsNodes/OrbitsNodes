@@ -1,5 +1,9 @@
 <p align="center">
-b6e9-4e6d-ab76-cc5e5eb114a6" />
+
+
+https://github.com/user-attachments/assets/86928c48-a13c-4142-9823-e48a15248bba
+
+
 </p>
 
 ### Orbits Nodes — Cosmos Validator & Network Infrastructure
