@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://pbs.twimg.com/profile_banners/2134769779147771904/1797840474/600x200" alt="Orbits Nodes Banner" width="100%" />
+<img width="1500" height="500" alt="Pink Black Bold Pxxxxxrofile Twitter Header" src="https://github.com/user-attachments/assets/42eda31a-b6e9-4e6d-ab76-cc5e5eb114a6" />
 </p>
 
 ### Orbits Nodes — Cosmos Validator & Network Infrastructure
