@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://pbs.twimg.com/profile_banners/2134769779147771904/1797807672/1500x500" alt="Orbits Nodes Banner" width="100%" />
+  <img src="https://pbs.twimg.com/profile_banners/2134769779147771904/1797840474/600x200" alt="Orbits Nodes Banner" width="100%" />
 </p>
 
 ### Orbits Nodes — Cosmos Validator & Network Infrastructure
