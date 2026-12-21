@@ -1,5 +1,5 @@
 <p align="center">
-<img width="1500" height="500" alt="Pink Black Bold Pxxxxxrofile Twitter Header" src="https://github.com/user-attachments/assets/42eda31a-b6e9-4e6d-ab76-cc5e5eb114a6" />
+b6e9-4e6d-ab76-cc5e5eb114a6" />
 </p>
 
 ### Orbits Nodes — Cosmos Validator & Network Infrastructure
