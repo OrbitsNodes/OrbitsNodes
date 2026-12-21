@@ -1,7 +1,7 @@
 <p align="center">
 
+<img width="2400" height="380" alt="Pink Black Bold Profile sssTwitter Header (2400 x 380 px)" src="https://github.com/user-attachments/assets/7b0048cd-bcff-4485-a279-884f43bd97b5" />
 
-https://github.com/user-attachments/assets/86928c48-a13c-4142-9823-e48a15248bba
 
 
 </p>
